@@ -1,0 +1,18 @@
+.box{
+    margin-left: 100px;
+    margin-top: 50px;
+    height: 150px;
+    width: 150px;
+    background-color: rebeccapurple;
+    animation-name: Rocks;
+    animation-duration: 10s;
+    animation-iteration-count: infinite;
+}
+@keyframes Rocks{
+    0%{
+        background-color: blue;
+    }
+    100%{
+        background-color: red;
+    }
+}

@@ -1,0 +1,26 @@
+[
+    {
+        "id":"501",
+        "name":"Tarun",
+        "branch":"cse",
+        "city":"ryj"
+    },
+    {
+        "id":"502",
+        "name":"Raju",
+        "branch":"cse",
+        "city":"kkd"
+    },
+    {
+        "id":"503",
+        "name":"Dinesh",
+        "branch":"cse",
+        "city":"Ong"
+    },
+    {
+        "id":"504",
+        "name":"Rahul",
+        "branch":"cse",
+        "city":"Vij"
+    }
+]

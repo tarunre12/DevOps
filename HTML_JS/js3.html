@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script type="text/javascript">
+        function cbkcheck(){
+            var str="SKILLS="
+            if(document.forms[0].cbk1.checked){
+                str=str+" "+document.forms[0].cbk1.value;
+            }if(document.forms[0].cbk2.checked){
+                str=str+" "+document.forms[0].cbk2.value;
+            }if(document.forms[0].cbk3.checked){
+                str=str+" "+document.forms[0].cbk3.value;
+            }if(document.forms[0].cbk4.checked){
+                str=str+" "+document.forms[0].cbk4.value;
+            }
+            alert(str);
+        }
+    </script>
+</head>
+<body>
+    <form>
+        <input type="checkbox" name="cbk1" value="Java">Java
+        <input type="checkbox" name="cbk2" value="python">pythonx`
+        <input type="checkbox" name="cbk3" value="flutter">flutter
+        <input type="checkbox" name="cbk4" value="DevOps">DevOps
+        <input type="button" value="Submit" onclick="cbkcheck()">
+    </form>
+</body>
+</html>

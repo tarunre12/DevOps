@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body onload="rocks()">
+    <center>
+        <font size=30 face="Mistral">
+            <h1 id="d1">TARUN REDDY</h1>
+    </center>
+    <script>
+        function rocks(){
+            var r=Math.round(Math.random()*255);
+            var g=Math.round(Math.random()*255);
+            var b=Math.round(Math.random()*255);
+            var h=document.getElementById("d1");
+            h.style.color='rgb('+r+'+'+g+'+'+b+')';
+            setTimeout(rocks,1000);
+        }
+    </script>
+</body>
+</html>

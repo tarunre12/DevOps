@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body onload="rocks()">
+    <center>
+        <h1 id ="time" style="font-size: 50px; font-family:Jokerman;width: 200px;height: 150px">
+        </h1>
+    </center>
+    <script>
+        function rocks(){
+            var d =new Date();
+            var h=d.getHours();
+            var m=d.getMinutes();
+            var s=d.getSeconds();
+            var c=document.getElementById("time");
+            c.innerHTML=h+":"+m+":"+s;
+            setTimeout(rocks,1000);
+        }
+    </script>
+</body>
+</html>

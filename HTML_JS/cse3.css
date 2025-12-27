@@ -1,0 +1,23 @@
+.demo{
+    height: 200px;
+    width: 200px;
+    background-color: blue;
+    animation-name: CseRocks;
+    animation-duration: 2s;
+    border-radius: 50px;
+    position: relative;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+
+}
+@keyframes CseRocks{
+    from{
+        left:50px;
+        transform: rotate(60deg);
+    }
+        to{
+            left: 600px;
+            transform: rotate(630deg);
+            background-color:red;
+        }
+}

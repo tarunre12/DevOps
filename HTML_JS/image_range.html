@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form>
+        <img src="cse1.png" id="p1" height = 200px>
+        <input type="range" id="size" min="500" max="2000" value= 0 oninput="cseRocks()">
+    </form>
+    <script>
+        function cseRocks(){
+            var photo = document.getElementById("p1");
+            var r = document.getElementById("size").value;
+            photo.style.height= r + 'px';
+        }
+    </script>
+</body>
+</html>
